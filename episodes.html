@@ -1,172 +1,150 @@
 <!DOCTYPE html>
-	<html>
-		<head>
-			<title>UNDI Episodes List</title>
-			<link rel="icon" type="image/x-icon" href="favicon.png">
-	
-			<style>
-			body {
-				background-image: url('images/background.png');
-				background-size: cover;
-				background-position: center;
-				background-repeat: no-repeat;
-				background-attachment: fixed;
-				
-				height: 1050px;
-				}
-				
-			/* UI stuff START */
-			.homelink {
-				position: absolute;
-				top: 35px;
-				left: 65px;
-				
-				
-				font-family: "Bahnschrift";
-				font-size: 20px;
-				color: white;
-				text-decoration: none;
-				}
-				
-			.episodeslink {
-				position: absolute;
-				top: 95px;
-				left: 65px;
-				
-				
-				font-family: "Bahnschrift";
-				font-size: 20px;
-				color: white;
-				text-decoration: none;
-				}
+<html>
+	<head>
+		<title>UNDI Episodes List</title>
+		<link rel="icon" type="image/x-icon" href="favicon.png">
 
-			.homeicon {
-				position: absolute;
-				top: 20px;
-			}
-			
-			.EPicon {
-				position: absolute;
-				top: 80px;
-			}
-				
-			.logo {
-				position: absolute;
-				left: 520px;
-				top: 50px;
-				}
-				
-			.samisostudios {
-				font-family: "Bahnschrift";
-				font-size: 20px;
-				position: absolute;
-				left: 800px;
-				top: 320px;
-				color: white;
-				}
-			/* UI stuff END */
-			
-			.title {
-				font-family: "Bahnschrift";
-				font-size: 60px;
-				
-				position: absolute;
-				left: 765px;
-				top: 450px;
-				
-				color: white;
-				}
-				
-				
-			/* Trailer 1 START */
-			.trailer1_Thumb {
-				position: absolute;
-				left: 300px;
-				top: 550px;
-			}
-			
-			.trailer1_Title {
-				position: absolute;
-				left: 1000px;
-				top: 570px;
-				
-				font-family: "Bahnschrift";
-				font-size: 40px;
-				
-				color: white;
-				}
-				
-			.trailer1_ButtonImg {
-				position: absolute;
-				left: 1180px;
-				top: 697px;
-				
-				z-index: 2;
-			}
-			
-			.trailer1_ButtonBox {
-				position: absolute;
-				left: 1040px;
-				top: 670px;
-				
-				width: 640px;
-				height: 100px;
-				
-				background-color: #7d0000;
-				border: 3px solid white;
-				
-				transition: background-color 0.3s ease;
-				
-				z-index: 1;
-			}
-			.trailer1_ButtonBox:hover {
-				background-color: #ffffff;
-			}
-			
-			.trailer1_ButtonText {
-				font-family: "Bahnschrift";
-				font-size: 30px;
-				
-				position: absolute;
-				left: 1250px;
-				top: 704px;
-				
-				width: 640px;
-				height: 100px;
-				
-				color: #ffffff;
-				
-				transition: color 0.3s ease;
-				
-				z-index: 3
-			}
-			
-			a:hover .trailer1_ButtonBox {
-				background-color: #ffffff;
-				}
+		<style>
+		@font-face {
+			font-family: 'Bahnschrift';
+			src: url('bahnschrift.ttf') format('truetype');
+		}
 
-			a:hover .trailer1_ButtonText {
-				color: #ff0000;
-			}
-			/* Trailer 1 END */
+		body {
+			background-image: url('background.png');
+			background-size: cover;
+			background-position: center;
+			background-repeat: no-repeat;
+			background-attachment: fixed;
+			height: 1050px;
+		}
 			
-			.comingsoon {
-				font-family: "Bahnschrift";
-				font-size: 60px;
-				
-				position: absolute;
-				left: 570px;
-				top: 970px;
-				
-				color: white;
-			}
-		</style>
-	
-	</head>
-	
-	<body>
+		/* UI stuff START */
+		.homelink {
+			position: absolute;
+			top: 35px;
+			left: 65px;
+			font-family: "Bahnschrift";
+			font-size: 20px;
+			color: white;
+			text-decoration: none;
+		}
+			
+		.episodeslink {
+			position: absolute;
+			top: 95px;
+			left: 65px;
+			font-family: "Bahnschrift";
+			font-size: 20px;
+			color: white;
+			text-decoration: none;
+		}
+
+		.homeicon {
+			position: absolute;
+			top: 20px;
+		}
 		
-		<img class="logo" src="images/undilogo.png"></img>
+		.EPicon {
+			position: absolute;
+			top: 80px;
+		}
+			
+		.logo {
+			position: absolute;
+			left: 520px;
+			top: 50px;
+		}
+			
+		.samisostudios {
+			font-family: "Bahnschrift";
+			font-size: 20px;
+			position: absolute;
+			left: 800px;
+			top: 320px;
+			color: white;
+		}
+		/* UI stuff END */
+		
+		.title {
+			font-family: "Bahnschrift";
+			font-size: 60px;
+			position: absolute;
+			left: 765px;
+			top: 450px;
+			color: white;
+		}
+			
+		/* Trailer 1 START */
+		.trailer1_Thumb {
+			position: absolute;
+			left: 300px;
+			top: 550px;
+		}
+		
+		.trailer1_Title {
+			position: absolute;
+			left: 1000px;
+			top: 570px;
+			font-family: "Bahnschrift";
+			font-size: 40px;
+			color: white;
+		}
+			
+		.trailer1_ButtonImg {
+			position: absolute;
+			left: 1180px;
+			top: 697px;
+			z-index: 2;
+		}
+		
+		.trailer1_ButtonBox {
+			position: absolute;
+			left: 1040px;
+			top: 670px;
+			width: 640px;
+			height: 100px;
+			background-color: #7d0000;
+			border: 3px solid white;
+			transition: background-color 0.3s ease;
+			z-index: 1;
+		}
+		
+		.trailer1_ButtonText {
+			font-family: "Bahnschrift";
+			font-size: 30px;
+			position: absolute;
+			left: 1250px;
+			top: 704px;
+			width: 640px;
+			height: 100px;
+			color: #ffffff;
+			transition: color 0.3s ease;
+			z-index: 3;
+		}
+		
+		a:hover .trailer1_ButtonBox {
+			background-color: #ffffff;
+		}
+
+		a:hover .trailer1_ButtonText {
+			color: #ff0000;
+		}
+		/* Trailer 1 END */
+		
+		.comingsoon {
+			font-family: "Bahnschrift";
+			font-size: 60px;
+			position: absolute;
+			left: 570px;
+			top: 970px;
+			color: white;
+		}
+		</style>
+	</head>
+
+	<body>
+		<img class="logo" src="undilogo.png">
 		
 		<div class="samisostudios">
 		a Samiso Studios production</div>
@@ -174,34 +152,24 @@
 		<div class="title">Episode List</div>
 		
 		<a href="index.html">
-			<img class="homeicon" src="images/icons/home.png" width="50" height="50"></img>
+			<img class="homeicon" src="home.png" width="50" height="50">
 			<div class="homelink">Home</div>
 		</a>
 		<a href="episodes.html">
-			<img class="EPicon" src="images/icons/episodes.png" width="50" height="50"></img>
-			<a href="episodes.html" class="episodeslink">Episodes</a>
+			<img class="EPicon" src="episodes.png" width="50" height="50">
+			<div class="episodeslink">Episodes</div>
 		</a>
 		
 		<!-- Trailer 1 -->
-		<img class="trailer1_Thumb" src="images/thumbnails/trailers/1.png" width="640" height="360">
+		<img class="trailer1_Thumb" src="1.png" width="640" height="360">
 		<div class="trailer1_Title">Unescapable Dimension | Official Trailer</div>
 		
 		<a href="https://www.youtube.com/watch?v=428ZRHZCSps" target="_blank">
-			<img class="trailer1_ButtonImg" src="images/icons/youtube.png" width="50" height="50">
+			<img class="trailer1_ButtonImg" src="youtube.png" width="50" height="50">
 			<div class="trailer1_ButtonBox"></div>
 			<div class="trailer1_ButtonText">Watch in YouTube</div>
 		</a>
 		
 		<div class="comingsoon">More episodes coming soon!</div>
 	</body>
-	
-	
-	
-	
-	
-	<style>
-	@font-face {
-				font-family: 'Bahnschrift';
-				src: url('bahnschrift.ttf') format('truetype');
-				}
-	</style>
+</html>
