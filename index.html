@@ -1,129 +1,125 @@
 <!DOCTYPE html>
-	<html>
-		<head>
-			<title>Unescapable Dimension</title>
-			<link rel="icon" type="image/x-icon" href="favicon.png">
-	
-			<style>
-			body {
-				background-image: url('images/background.png');
-				background-size: cover;
-				background-position: center;
-				background-repeat: no-repeat;
-				background-attachment: fixed;
-				}
-				
-			.homelink {
-				position: absolute;
-				top: 35px;
-				left: 65px;
-				
-				
-				font-family: "Bahnschrift";
-				font-size: 20px;
-				color: white;
-				text-decoration: none;
-				}
-				
-			.episodeslink {
-				position: absolute;
-				top: 95px;
-				left: 65px;
-				
-				
-				font-family: "Bahnschrift";
-				font-size: 20px;
-				color: white;
-				text-decoration: none;
-				}
-				
-			.EPlist {
-				position: absolute;
-				left: 830px;
-				top: 870px;
-				
-				font-family: "Bahnschrift";
-				font-size: 40px;
-				color: white;
-				}
-				
-			.homeicon {
-				position: absolute;
-				top: 20px;
+<html>
+	<head>
+		<title>Unescapable Dimension</title>
+		<link rel="icon" type="image/x-icon" href="favicon.png">
+
+		<style>
+		body {
+			background-image: url('background.png');
+			background-size: cover;
+			background-position: center;
+			background-repeat: no-repeat;
+			background-attachment: fixed;
 			}
 			
-			.EPicon {
-				position: absolute;
-				top: 80px;
+		.homelink {
+			position: absolute;
+			top: 35px;
+			left: 65px;
+			font-family: "Bahnschrift";
+			font-size: 20px;
+			color: white;
+			text-decoration: none;
 			}
 			
-			@font-face {
-				font-family: 'Bahnschrift';
-				src: url('bahnschrift.ttf') format('truetype');
-				}
-				
-			.logo {
-				position: absolute;
-				left: 520px;
-				top: 50px;
-				}
+		.episodeslink {
+			position: absolute;
+			top: 95px;
+			left: 65px;
+			font-family: "Bahnschrift";
+			font-size: 20px;
+			color: white;
+			text-decoration: none;
+			}
 			
-			.samisostudios {
-				font-family: "Bahnschrift";
-				font-size: 20px;
-				position: absolute;
-				left: 800px;
-				top: 320px;
-				color: white;
-				}
-				
-			.latestEP {
-				font-family: "Bahnschrift";
-				font-size: 50px;
-				position: absolute;
-				left: 725px;
-				top: 420px;
-				color: white;
-				}
-				
-			.ytEmbed {
-				position: absolute;
-				left: 655px;
-				top: 520px;
-				}
-		</style>
+		.EPlist {
+			position: absolute;
+			left: 830px;
+			top: 870px;
+			font-family: "Bahnschrift";
+			font-size: 40px;
+			color: white;
+			}
+			
+		.homeicon {
+			position: absolute;
+			top: 20px;
+		}
+		
+		.EPicon {
+			position: absolute;
+			top: 80px;
+		}
+		
+		@font-face {
+			font-family: 'Bahnschrift';
+			src: url('bahnschrift.ttf') format('truetype');
+			}
+			
+		.logo {
+			position: absolute;
+			left: 520px;
+			top: 50px;
+			}
+		
+		.samisostudios {
+			font-family: "Bahnschrift";
+			font-size: 20px;
+			position: absolute;
+			left: 800px;
+			top: 320px;
+			color: white;
+			}
+			
+		.latestEP {
+			font-family: "Bahnschrift";
+			font-size: 50px;
+			position: absolute;
+			left: 725px;
+			top: 420px;
+			color: white;
+			}
+			
+		.ytEmbed {
+			position: absolute;
+			left: 655px;
+			top: 520px;
+			}
+	</style>
+
+</head>
+
+<body>
 	
-	</head>
+	<img class="logo" src="undilogo.png">
 	
-	<body>
-		
-		<img class="logo" src="images/undilogo.png"></img>
-		
-		<div class="samisostudios">
-		a Samiso Studios production</div>
-		
-		<a href="index.html">
-			<img class="homeicon" src="images/icons/home.png" width="50" height="50"></img>
-			<div class="homelink">Home</div>
-		</a>
-		<a href="episodes.html">
-			<img class="EPicon" src="images/icons/episodes.png" width="50" height="50"></img>
-			<div class="episodeslink">Episodes</div>
-		</a>
-		
-		<a href="episodes.html" class="EPlist">Episode List</a>
-		
-		
-		<div class="latestEP">Our latest episode!</div>
-		
-		<iframe class="ytEmbed"
-		width="560"
-		height="315"
-		src="https://www.youtube.com/embed/428ZRHZCSps?si=jkXeoP45lW1OzS4H"
-		title="YouTube video player"
-		frameborder="0"
-		allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-		referrerpolicy="strict-origin-when-cross-origin"
-		allowfullscreen>
-		</iframe>
-	</body>
+	<div class="samisostudios">
+	a Samiso Studios production</div>
+	
+	<a href="index.html">
+		<img class="homeicon" src="home.png" width="50" height="50">
+		<div class="homelink">Home</div>
+	</a>
+	<a href="episodes.html">
+		<img class="EPicon" src="episodes.png" width="50" height="50">
+		<div class="episodeslink">Episodes</div>
+	</a>
+	
+	<a href="episodes.html" class="EPlist">Episode List</a>
+	
+	
+	<div class="latestEP">Our latest episode!</div>
+	
+	<iframe class="ytEmbed"
+	width="560"
+	height="315"
+	src="https://www.youtube.com/embed/428ZRHZCSps?si=jkXeoP45lW1OzS4H"
+	title="YouTube video player"
+	frameborder="0"
+	allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+	referrerpolicy="strict-origin-when-cross-origin"
+	allowfullscreen>
+	</iframe>
+</body>
+</html>
