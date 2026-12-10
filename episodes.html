@@ -1,175 +1,215 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
 		<title>UNDI Episodes List</title>
 		<link rel="icon" type="image/x-icon" href="favicon.png">
 
 		<style>
-		@font-face {
-			font-family: 'Bahnschrift';
-			src: url('bahnschrift.ttf') format('truetype');
-		}
+			@font-face {
+				font-family: 'Bahnschrift';
+				src: url('bahnschrift.ttf') format('truetype');
+			}
 
-		body {
-			background-image: url('background.png');
-			background-size: cover;
-			background-position: center;
-			background-repeat: no-repeat;
-			background-attachment: fixed;
-			height: 1050px;
-		}
-			
-		/* UI stuff START */
-		.homelink {
-			position: absolute;
-			top: 35px;
-			left: 65px;
-			font-family: "Bahnschrift";
-			font-size: 20px;
-			color: white;
-			text-decoration: none;
-		}
-			
-		.episodeslink {
-			position: absolute;
-			top: 95px;
-			left: 65px;
-			font-family: "Bahnschrift";
-			font-size: 20px;
-			color: white;
-			text-decoration: none;
-		}
+			* {
+				box-sizing: border-box;
+				margin: 0;
+				padding: 0;
+			}
 
-		.homeicon {
-			position: absolute;
-			top: 20px;
-		}
-		
-		.EPicon {
-			position: absolute;
-			top: 80px;
-		}
-			
-		.logo {
-			position: absolute;
-			left: 520px;
-			top: 50px;
-		}
-			
-		.samisostudios {
-			font-family: "Bahnschrift";
-			font-size: 20px;
-			position: absolute;
-			left: 800px;
-			top: 320px;
-			color: white;
-		}
-		/* UI stuff END */
-		
-		.title {
-			font-family: "Bahnschrift";
-			font-size: 60px;
-			position: absolute;
-			left: 765px;
-			top: 450px;
-			color: white;
-		}
-			
-		/* Trailer 1 START */
-		.trailer1_Thumb {
-			position: absolute;
-			left: 300px;
-			top: 550px;
-		}
-		
-		.trailer1_Title {
-			position: absolute;
-			left: 1000px;
-			top: 570px;
-			font-family: "Bahnschrift";
-			font-size: 40px;
-			color: white;
-		}
-			
-		.trailer1_ButtonImg {
-			position: absolute;
-			left: 1180px;
-			top: 697px;
-			z-index: 2;
-		}
-		
-		.trailer1_ButtonBox {
-			position: absolute;
-			left: 1040px;
-			top: 670px;
-			width: 640px;
-			height: 100px;
-			background-color: #7d0000;
-			border: 3px solid white;
-			transition: background-color 0.3s ease;
-			z-index: 1;
-		}
-		
-		.trailer1_ButtonText {
-			font-family: "Bahnschrift";
-			font-size: 30px;
-			position: absolute;
-			left: 1250px;
-			top: 704px;
-			width: 640px;
-			height: 100px;
-			color: #ffffff;
-			transition: color 0.3s ease;
-			z-index: 3;
-		}
-		
-		a:hover .trailer1_ButtonBox {
-			background-color: #ffffff;
-		}
+			body {
+				background-image: url('background.png');
+				background-size: cover;
+				background-position: center;
+				background-repeat: no-repeat;
+				background-attachment: fixed;
+				font-family: "Bahnschrift", sans-serif;
+				color: white;
+				min-height: 100vh;
+				display: flex;
+				flex-direction: column;
+				align-items: center;
+				padding: 20px;
+			}
 
-		a:hover .trailer1_ButtonText {
-			color: #ff0000;
-		}
-		/* Trailer 1 END */
-		
-		.comingsoon {
-			font-family: "Bahnschrift";
-			font-size: 60px;
-			position: absolute;
-			left: 570px;
-			top: 970px;
-			color: white;
-		}
+			.nav-menu {
+				align-self: flex-start;
+				display: flex;
+				flex-direction: column;
+				gap: 12px;
+				margin-bottom: 20px;
+			}
+
+			.nav-item {
+				display: flex;
+				align-items: center;
+				gap: 12px;
+				color: white;
+				text-decoration: none;
+				font-size: 20px;
+				transition: opacity 0.2s ease;
+			}
+
+			.nav-item:hover {
+				opacity: 0.8;
+			}
+
+			.nav-item img {
+				width: 45px;
+				height: 45px;
+			}
+
+			.container {
+				width: 100%;
+				max-width: 1200px;
+				display: flex;
+				flex-direction: column;
+				align-items: center;
+				text-align: center;
+			}
+
+			.logo {
+				width: 100%;
+				max-width: 650px;
+				height: auto;
+				margin-bottom: 10px;
+			}
+
+			.samisostudios {
+				font-size: 20px;
+				margin-bottom: 40px;
+			}
+
+			.title {
+				font-size: clamp(36px, 5vw, 60px);
+				margin-bottom: 40px;
+			}
+
+			.episode-card {
+				width: 100%;
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				gap: 40px;
+				margin-bottom: 60px;
+			}
+
+			.trailer1_Thumb {
+				width: 100%;
+				max-width: 560px;
+				height: auto;
+				aspect-ratio: 16 / 9;
+				object-fit: cover;
+			}
+
+			.episode-info {
+				display: flex;
+				flex-direction: column;
+				align-items: center;
+				gap: 25px;
+				max-width: 560px;
+				width: 100%;
+			}
+
+			.trailer1_Title {
+				font-size: clamp(26px, 3vw, 40px);
+			}
+
+			.yt-button {
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				gap: 18px;
+				width: 100%;
+				max-width: 520px;
+				padding: 22px 25px;
+				background-color: #7d0000;
+				border: 3px solid white;
+				color: #ffffff;
+				text-decoration: none;
+				font-size: clamp(22px, 2.5vw, 30px);
+				transition: background-color 0.3s ease, color 0.3s ease;
+			}
+
+			.yt-button img {
+				width: 45px;
+				height: 45px;
+			}
+
+			.yt-button:hover {
+				background-color: #ffffff;
+				color: #ff0000;
+			}
+
+			.comingsoon {
+				font-size: clamp(32px, 5vw, 60px);
+				margin-bottom: 50px;
+			}
+
+			@media (max-width: 950px) {
+				.episode-card {
+					flex-direction: column;
+					gap: 25px;
+				}
+			}
+
+			@media (max-width: 600px) {
+				.nav-menu {
+					flex-direction: row;
+					justify-content: center;
+					align-self: center;
+					gap: 24px;
+					margin-bottom: 25px;
+				}
+
+				.nav-item img {
+					width: 36px;
+					height: 36px;
+				}
+
+				.yt-button {
+					padding: 16px 20px;
+				}
+
+				.yt-button img {
+					width: 35px;
+					height: 35px;
+				}
+			}
 		</style>
 	</head>
 
 	<body>
-		<img class="logo" src="undilogo.png">
-		
-		<div class="samisostudios">
-		a Samiso Studios production</div>
-		
-		<div class="title">Episode List</div>
-		
-		<a href="index.html">
-			<img class="homeicon" src="home.png" width="50" height="50">
-			<div class="homelink">Home</div>
-		</a>
-		<a href="episodes.html">
-			<img class="EPicon" src="episodes.png" width="50" height="50">
-			<div class="episodeslink">Episodes</div>
-		</a>
-		
-		<!-- Trailer 1 -->
-		<img class="trailer1_Thumb" src="1.png" width="640" height="360">
-		<div class="trailer1_Title">Unescapable Dimension | Official Trailer</div>
-		
-		<a href="https://www.youtube.com/watch?v=428ZRHZCSps" target="_blank">
-			<img class="trailer1_ButtonImg" src="youtube.png" width="50" height="50">
-			<div class="trailer1_ButtonBox"></div>
-			<div class="trailer1_ButtonText">Watch in YouTube</div>
-		</a>
-		
-		<div class="comingsoon">More episodes coming soon!</div>
+		<nav class="nav-menu">
+			<a href="index.html" class="nav-item">
+				<img src="home.png" alt="Home">
+				<span>Home</span>
+			</a>
+			<a href="episodes.html" class="nav-item">
+				<img src="episodes.png" alt="Episodes">
+				<span>Episodes</span>
+			</a>
+		</nav>
+
+		<main class="container">
+			<img class="logo" src="undilogo.png" alt="Unescapable Dimension Logo">
+			<div class="samisostudios">a Samiso Studios production</div>
+
+			<div class="title">Episode List</div>
+
+			<div class="episode-card">
+				<img class="trailer1_Thumb" src="1.png" alt="Unescapable Dimension Official Trailer Thumbnail">
+				<div class="episode-info">
+					<div class="trailer1_Title">Unescapable Dimension | Official Trailer</div>
+					<a href="https://youtube.com" target="_blank" class="yt-button">
+						<img src="youtube.png" alt="YouTube">
+						<span>Watch in YouTube</span>
+					</a>
+				</div>
+			</div>
+
+			<div class="comingsoon">(EPISODE 1 RELEASING IN DECEMBER OR 2027!) More episodes coming soon!</div>
+		</main>
 	</body>
 </html>
